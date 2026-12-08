@@ -5,7 +5,7 @@
 <script>try{if(localStorage.getItem('eb-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');var l=localStorage.getItem('eb-lang');if(l==='bn')document.documentElement.lang='bn'}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EstateBridge by MAZE Ventures Limited | Flats, Commercial Space and Land for Sale in Dhaka</title>
-<meta name="claude:search" content="A property broker website for flats, commercial space and land for sale. Visitors search and filter listings by type, area and budget, open a property for photos and details, and contact the broker by call or WhatsApp. Black and deep maroon real-estate landing page with a city skyline, Bangla toggle and dark mode.">
+<meta name="claude:search" content="A property broker website for flats, commercial space and land for sale. Visitors search and filter listings by type, area and budget, open a property for photos and details, and contact the broker by call or WhatsApp. Black and deep maroon real-estate landing page with a city skyline, a featured green-and-gold apartment project, Bangla toggle and dark mode.">
 <meta name="description" content="EstateBridge connects people with the right property. Apartments, commercial space and land for sale across Dhaka, with papers checked before you visit. A MAZE Ventures Limited company, Uttara, Dhaka.">
 <link rel="canonical" href="https://estatebridge.mazeventuresltd.com/">
 <meta name="theme-color" content="#7A0010">
@@ -110,6 +110,32 @@ section{padding:92px 0}
 .kicker{font-size:.74rem;font-weight:700;letter-spacing:var(--track);text-transform:uppercase;color:var(--red);margin-bottom:10px}
 h2{font-family:var(--head);font-weight:600;font-size:clamp(1.7rem,3.2vw,2.5rem);line-height:1.2}
 .lead{color:var(--mute);max-width:56ch;margin-top:10px}
+
+/* ---------- featured project: Ummah Palace ---------- */
+.up{background:#0e3b2c;color:#f3efe4;padding:84px 0;position:relative;overflow:hidden}
+.up::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 100% 0,rgba(201,162,74,.16),transparent 60%);pointer-events:none}
+.up .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;position:relative}
+.up figure{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3.24;box-shadow:0 24px 60px rgba(0,0,0,.35);outline:1px solid rgba(201,162,74,.45);outline-offset:8px}
+.up figure img{width:100%;height:100%;object-fit:cover}
+.up figcaption{position:absolute;left:14px;bottom:14px;display:inline-flex;gap:6px;align-items:center;background:rgba(14,59,44,.88);color:#fff;font-size:.82rem;font-weight:600;padding:7px 12px;border-radius:999px}
+.up figcaption svg{width:15px;height:15px;color:#d8b25c}
+.up .kicker{color:#d8b25c}
+.up h2{color:#fff;font-size:clamp(2rem,3.6vw,2.8rem)}
+.up .sub{color:#d8b25c;font-size:1.1rem;font-weight:600;margin-top:6px}
+.up .lead{color:rgba(243,239,228,.8);margin-top:12px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(201,162,74,.35);border:1px solid rgba(201,162,74,.35);border-radius:14px;overflow:hidden;margin:24px 0 20px}
+.facts div{background:#0e3b2c;padding:14px 12px}
+.facts b{display:block;font-size:1.15rem;color:#fff;line-height:1.25}
+.facts small{font-size:.74rem;color:rgba(243,239,228,.7)}
+.up ul{list-style:none;display:grid;gap:9px;margin-bottom:26px;font-size:.95rem}
+.up li{display:flex;gap:10px;align-items:flex-start}
+.up li svg{width:18px;height:18px;color:#d8b25c;flex:none;margin-top:3px}
+.up .btns{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.up .btn-line{background:transparent;color:#fff;border-color:rgba(243,239,228,.4)}
+.up .btn-line:hover{border-color:#fff}
+.up .by{font-size:.8rem;color:rgba(243,239,228,.6);margin-top:16px}
+@media (max-width:1000px){.up .wrap{grid-template-columns:1fr;gap:34px}}
+@media (max-width:640px){.up{padding:64px 0}.facts{grid-template-columns:1fr 1fr}}
 
 /* ---------- listings ---------- */
 #listings{background:var(--paper)}
@@ -345,6 +371,7 @@ html[data-theme="dark"] .demo-note{background:#2d2610;color:#f0d98a;border-color
     <div class="navr">
       <nav id="nav">
         <ul>
+          <li><a href="#ummah-palace" data-t="nav.up">Ummah Palace</a></li>
           <li><a href="#listings" data-t="nav.props">Properties</a></li>
           <li><a href="#services" data-t="nav.services">Services</a></li>
           <li><a href="#process" data-t="nav.process">How it works</a></li>
@@ -383,6 +410,37 @@ html[data-theme="dark"] .demo-note{background:#2d2610;color:#f0d98a;border-color
       <span><svg><use href="#i-check"/></svg><span data-t="chip.1">Apartments, commercial space and land for sale</span></span>
       <span><svg><use href="#i-check"/></svg><span data-t="chip.2">Papers checked before you visit</span></span>
       <span><svg><use href="#i-check"/></svg><span data-t="chip.3">Backed by MAZE Ventures Limited</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="up" id="ummah-palace" aria-labelledby="up-h">
+  <div class="wrap">
+    <figure class="rv">
+      <img src="images/up-1.webp" alt="Ummah Palace, a 14-storey residential building in Uttara Sector 10" width="1400" height="1134" loading="lazy">
+      <figcaption><svg><use href="#i-pin"/></svg><span data-t="up.loc">Ranavola, Sector 10, Uttara, Dhaka</span></figcaption>
+    </figure>
+    <div class="rv">
+      <p class="kicker" data-t="up.kicker">Featured project · Marketed by EstateBridge</p>
+      <h2 id="up-h" data-t="up.h">Ummah Palace</h2>
+      <p class="sub" data-t="up.sub">A modern home built on Islamic values</p>
+      <p class="lead" data-t="up.lead">Land-share apartments in Uttara Sector 10. Your share of the land is registered in your name, and construction is paid in stages as the work progresses.</p>
+      <div class="facts">
+        <div><b data-t="up.f1">34 katha</b><small data-t="up.f1s">Land</small></div>
+        <div><b data-t="up.f2">14 floors</b><small data-t="up.f2s">B+G+13</small></div>
+        <div><b data-t="up.f3">156</b><small data-t="up.f3s">Apartments</small></div>
+        <div><b data-t="up.f4">1,000 &amp; 1,400</b><small data-t="up.f4s">sqft units</small></div>
+      </div>
+      <ul>
+        <li><svg><use href="#i-check"/></svg><span data-t="up.b1">A dedicated 5'×5' prayer space in every apartment</span></li>
+        <li><svg><use href="#i-check"/></svg><span data-t="up.b2">About 10 minutes from Diabari metro station</span></li>
+        <li><svg><use href="#i-check"/></svg><span data-t="up.b3">Basement parking for every flat, 6 lifts, rooftop garden and kids' play area</span></li>
+      </ul>
+      <div class="btns">
+        <a class="btn btn-wa" data-wa="up" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+        <a class="btn btn-line" data-tel href="tel:+8801719089794"><svg><use href="#i-phone"/></svg><span data-t="up.call">Call for price &amp; site visit</span></a>
+      </div>
+      <p class="by" data-t="up.by">A project of Ummah Housing Ltd.</p>
     </div>
   </div>
 </section>
@@ -575,7 +633,7 @@ var lang = root.lang === 'bn' ? 'bn' : 'en';
 /* ---------- translations ---------- */
 var T = {
  en:{
-  'nav.props':'Properties','nav.services':'Services','nav.process':'How it works','nav.contact':'Contact',
+  'nav.up':'Ummah Palace','nav.props':'Properties','nav.services':'Services','nav.process':'How it works','nav.contact':'Contact',
   'hero.eyebrow':'Property brokerage · Dhaka','hero.title':'Find the <em>right property</em>, without the runaround',
   'tagline':'Connecting People with the right Property.',
   'cat.all':'All','cat.residential':'Apartments & homes','cat.commercial':'Commercial','cat.land':'Land & plots',
@@ -605,11 +663,17 @@ var T = {
   'c.kicker':'Contact','c.title':'Talk to us about a property','c.lead':'Quote the listing ID (for example EB-1001) and we will get back to you with details and a visit time.',
   'c.name':'Abdullah Al Mamun','c.role':'Managing Director','c.phone':'Phone','c.email':'Email','c.office':'Office','c.addr':'House 09, Road 3/E, Sector 09, Uttara, Dhaka 1230',
   'ft.browse':'Browse','ft.contact':'Contact','ft.note':'Listing details are provided by owners and checked by our team; please confirm before payment.',
+  'wa.up':'Hi EstateBridge, I am interested in Ummah Palace (Uttara Sector 10). Please share the price and payment plan.',
+  'up.loc':'Ranavola, Sector 10, Uttara, Dhaka','up.kicker':'Featured project · Marketed by EstateBridge','up.h':'Ummah Palace','up.sub':'A modern home built on Islamic values',
+  'up.lead':'Land-share apartments in Uttara Sector 10. Your share of the land is registered in your name, and construction is paid in stages as the work progresses.',
+  'up.f1':'34 katha','up.f1s':'Land','up.f2':'14 floors','up.f2s':'B+G+13','up.f3':'156','up.f3s':'Apartments','up.f4':'1,000 & 1,400','up.f4s':'sqft units',
+  'up.b1':"A dedicated 5'×5' prayer space in every apartment",'up.b2':'About 10 minutes from Diabari metro station','up.b3':"Basement parking for every flat, 6 lifts, rooftop garden and kids' play area",
+  'up.call':'Call for price & site visit','up.by':'A project of Ummah Housing Ltd.',
   'wa.general':'Hi EstateBridge, I am looking for a property.','wa.sell':'Hi EstateBridge, I would like to sell my property.','wa.item':'Hi EstateBridge, I am interested in {id}: {t}. {u}',
   'mail.subj':'Enquiry about {id}'
  },
  bn:{
-  'nav.props':'প্রপার্টি','nav.services':'সেবা','nav.process':'যেভাবে কাজ করি','nav.contact':'যোগাযোগ',
+  'nav.up':'উম্মাহ প্যালেস','nav.props':'প্রপার্টি','nav.services':'সেবা','nav.process':'যেভাবে কাজ করি','nav.contact':'যোগাযোগ',
   'hero.eyebrow':'প্রপার্টি ব্রোকারেজ · ঢাকা','hero.title':'ঝামেলা ছাড়াই খুঁজে নিন <em>সঠিক প্রপার্টি</em>',
   'tagline':'সঠিক প্রপার্টির সাথে মানুষের সংযোগ।',
   'cat.all':'সব','cat.residential':'অ্যাপার্টমেন্ট ও বাড়ি','cat.commercial':'কমার্শিয়াল','cat.land':'জমি ও প্লট',
@@ -639,6 +703,12 @@ var T = {
   'c.kicker':'যোগাযোগ','c.title':'প্রপার্টি নিয়ে কথা বলুন','c.lead':'লিস্টিং আইডি (যেমন EB-1001) উল্লেখ করুন, আমরা বিস্তারিত ও ভিজিটের সময় জানিয়ে দেব।',
   'c.name':'আবদুল্লাহ আল মামুন','c.role':'ব্যবস্থাপনা পরিচালক','c.phone':'ফোন','c.email':'ইমেইল','c.office':'অফিস','c.addr':'বাড়ি ০৯, রোড ৩/ই, সেক্টর ০৯, উত্তরা, ঢাকা ১২৩০',
   'ft.browse':'দেখুন','ft.contact':'যোগাযোগ','ft.note':'লিস্টিংয়ের তথ্য মালিকদের দেওয়া এবং আমাদের টিম যাচাই করে; অর্থ প্রদানের আগে নিশ্চিত হয়ে নিন।',
+  'wa.up':'হ্যালো EstateBridge, আমি উম্মাহ প্যালেস (উত্তরা সেক্টর ১০) নিয়ে আগ্রহী। দাম ও পেমেন্ট প্ল্যান জানাবেন।',
+  'up.loc':'রানাভোলা, সেক্টর-১০, উত্তরা, ঢাকা','up.kicker':'ফিচার্ড প্রকল্প · মার্কেটিং করছে EstateBridge','up.h':'উম্মাহ প্যালেস','up.sub':'ইসলামী মূল্যবোধে গড়া আধুনিক নীড়',
+  'up.lead':'উত্তরা সেক্টর ১০-এ জমির অংশসহ অ্যাপার্টমেন্ট। জমির আনুপাতিক অংশ আপনার নামে রেজিস্ট্রি হবে, আর নির্মাণ ব্যয় পরিশোধ হবে কাজের অগ্রগতি অনুযায়ী ধাপে ধাপে।',
+  'up.f1':'৩৪ কাঠা','up.f1s':'জমি','up.f2':'১৪ তলা','up.f2s':'B+G+13','up.f3':'১৫৬টি','up.f3s':'অ্যাপার্টমেন্ট','up.f4':'১,০০০ ও ১,৪০০','up.f4s':'বর্গফুটের ইউনিট',
+  'up.b1':"প্রতিটি অ্যাপার্টমেন্টে ৫'×৫' আলাদা নামাজের স্থান",'up.b2':'দিয়াবাড়ী মেট্রো স্টেশন থেকে প্রায় ১০ মিনিট','up.b3':'প্রতিটি ফ্ল্যাটের জন্য বেসমেন্ট পার্কিং, ৬টি লিফট, রুফটপ গার্ডেন ও শিশুদের খেলার জায়গা',
+  'up.call':'দাম ও সাইট ভিজিটের জন্য কল করুন','up.by':'উম্মাহ হাউজিং লিমিটেড-এর একটি প্রকল্প।',
   'wa.general':'হ্যালো EstateBridge, আমি একটি প্রপার্টি খুঁজছি।','wa.sell':'হ্যালো EstateBridge, আমি আমার প্রপার্টি বিক্রি করতে চাই।','wa.item':'হ্যালো EstateBridge, আমি {id}: {t} নিয়ে আগ্রহী। {u}',
   'mail.subj':'{id} সম্পর্কে জানতে চাই'
  }
